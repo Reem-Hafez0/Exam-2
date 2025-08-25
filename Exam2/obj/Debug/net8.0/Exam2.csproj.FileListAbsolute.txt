@@ -1,0 +1,14 @@
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\bin\Debug\net8.0\Exam2.exe
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\bin\Debug\net8.0\Exam2.deps.json
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\bin\Debug\net8.0\Exam2.runtimeconfig.json
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\bin\Debug\net8.0\Exam2.dll
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\bin\Debug\net8.0\Exam2.pdb
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.AssemblyInfoInputs.cache
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.AssemblyInfo.cs
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.csproj.CoreCompileInputs.cache
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.dll
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\refint\Exam2.dll
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.pdb
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\Exam2.genruntimeconfig.cache
+D:\.NET (Route)\2_C#\7 OOP\7.2.oop\Exam2\Exam2\obj\Debug\net8.0\ref\Exam2.dll
